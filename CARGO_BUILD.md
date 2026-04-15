@@ -76,21 +76,22 @@ cargo build --profile=release-tiny -p scx_flash
 
 ### List of schedulers
 
-| Scheduler name | Example build command |
-|----------------|------------------------|
-| `scx_bpfland`  | `cargo build --release -p scx_bpfland` |
-| `scx_chaos`    | `cargo build --release -p scx_chaos` |
-| `scx_cosmos`   | `cargo build --release -p scx_cosmos` |
-| `scx_flash`    | `cargo build --release -p scx_flash` |
-| `scx_lavd`     | `cargo build --release -p scx_lavd` |
-| `scx_layered`  | `cargo build --release -p scx_layered` |
-| `scx_mitosis`  | `cargo build --release -p scx_mitosis` |
-| `scx_p2dq`     | `cargo build --release -p scx_p2dq` |
-| `scx_rlfifo`   | `cargo build --release -p scx_rlfifo` |
-| `scx_rustland` | `cargo build --release -p scx_rustland` |
-| `scx_rusty`    | `cargo build --release -p scx_rusty` |
-| `scx_tickless` | `cargo build --release -p scx_tickless` |
-| `scx_wd40`     | `cargo build --release -p scx_wd40` |
+| Scheduler name  | Example build command |
+|-----------------|------------------------|
+| `scx_bpfland`   | `cargo build --release -p scx_bpfland` |
+| `scx_chaos`     | `cargo build --release -p scx_chaos` |
+| `scx_cosmos`    | `cargo build --release -p scx_cosmos` |
+| `scx_flash`     | `cargo build --release -p scx_flash` |
+| `scx_lavd`      | `cargo build --release -p scx_lavd` |
+| `scx_layered`   | `cargo build --release -p scx_layered` |
+| `scx_mitosis`   | `cargo build --release -p scx_mitosis` |
+| `scx_p2dq`      | `cargo build --release -p scx_p2dq` |
+| `scx_real-time` | `cargo build --release -p scx_real-time` |
+| `scx_rlfifo`    | `cargo build --release -p scx_rlfifo` |
+| `scx_rustland`  | `cargo build --release -p scx_rustland` |
+| `scx_rusty`     | `cargo build --release -p scx_rusty` |
+| `scx_tickless`  | `cargo build --release -p scx_tickless` |
+| `scx_wd40`      | `cargo build --release -p scx_wd40` |
 
 ---
 

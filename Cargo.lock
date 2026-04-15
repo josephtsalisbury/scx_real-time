@@ -3959,6 +3959,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "scx_real-time"
+version = "1.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "ctrlc",
+ "libbpf-rs",
+ "scx_cargo",
+ "scx_utils",
+]
+
+[[package]]
 name = "scx_rlfifo"
 version = "1.1.0"
 dependencies = [

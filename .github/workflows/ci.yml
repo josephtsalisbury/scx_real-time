@@ -205,7 +205,7 @@ jobs:
         scheds:
           - flash beerland bpfland cosmos
           - layered p2dq lavd mitosis
-          - rlfifo rustland tickless
+          - real-time rlfifo rustland tickless
     steps:
       - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@stable
